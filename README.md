@@ -1,7 +1,8 @@
 # Hi, I'm Lev
 
-## About Me<img width="500" height="250" alt="157955889440" src="https://github.com/user-attachments/assets/6c430c2a-7f2c-427a-817c-6f2c39cf570f" />
+<img width="500" height="250" alt="157955889440" src="https://github.com/user-attachments/assets/6c430c2a-7f2c-427a-817c-6f2c39cf570f" />
 
+## About Me
 
 I'm a physicist who writes code, focusing on Python development, backend services, and clean frontends. I enjoy building automation tools, Discord bots, and full-stack applications.
 
