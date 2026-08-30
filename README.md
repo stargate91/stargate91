@@ -1,6 +1,6 @@
 # Hi, I'm Lev
 
-<img width="500" height="250" alt="157955889440" src="https://github.com/user-attachments/assets/6c430c2a-7f2c-427a-817c-6f2c39cf570f" />
+<img width="500" height="188" alt="159528528495" src="https://github.com/user-attachments/assets/39eba76a-264a-43bc-9343-bc6f89480828" />
 
 ## About Me
 
