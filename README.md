@@ -19,7 +19,7 @@ What I work with:
 
 ## Contact
 
-- Email: leventegall@proton.me
+- Email: levicore@proton.me
 
 ---
 
